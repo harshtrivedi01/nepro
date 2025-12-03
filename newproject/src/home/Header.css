@@ -1,0 +1,263 @@
+.banner-section {
+  position: relative;
+  width: 100%;
+}
+
+.banner-column {
+  position: relative;
+}
+
+.banner-image {
+  width: 100%;
+  height: 100vh;
+  object-fit: cover;
+  display: block;
+  margin-top: 34px;
+  filter: brightness(70%);
+}
+
+.banner-inner {
+  position: absolute;
+  top: 50%;
+  left: 50px;
+  transform: translateY(-50%);
+  max-width: 500px;
+  color: #fff;
+}
+
+.heading-xl {
+  font-size: 18px;
+  font-weight: 400;
+  margin-bottom: 20px;
+}
+
+.paragraph {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 25px;
+  line-height: 1.5;
+}
+
+.btn-blue {
+  background: #007bff;
+  border: none;
+  padding: 12px 25px;
+  font-size: 16px;
+  color: #fff;
+  cursor: pointer;
+  border-radius: 6px;
+  transition: 0.3s ease;
+}
+
+.btn-blue:hover {
+  background: #0056d2;
+}
+
+@media (max-width: 1024px) {
+  .banner-inner {
+    left: 30px;
+    max-width: 70%;
+  }
+
+  .paragraph {
+    font-size: 18px;
+  }
+}
+
+@media (max-width: 768px) {
+  .banner-image {
+    height: 80vh;
+  }
+
+  .banner-inner {
+    left: 20px;
+    max-width: 90%;
+  }
+
+  .heading-xl {
+    font-size: 16px;
+  }
+
+  .paragraph {
+    font-size: 16px;
+  }
+
+  .btn-blue {
+    padding: 10px 20px;
+    font-size: 15px;
+  }
+}
+
+@media (max-width: 480px) {
+  .banner-image {
+    height: 70vh;
+  }
+
+  .banner-inner {
+    left: 15px;
+    right: 15px;
+    transform: translateY(-40%);
+  }
+
+  .heading-xl {
+    font-size: 14px;
+  }
+
+  .paragraph {
+    font-size: 15px;
+  }
+
+  .btn-blue {
+    width: 100%;
+    text-align: center;
+    padding: 12px;
+  }
+}
+
+
+
+.appointment-form-container {
+  position: absolute;
+  bottom: -70px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 90%;
+  max-width: 1200px;
+}
+
+.appointment-form {
+  background: white;
+  padding: 30px;
+ 
+  display: flex;
+  gap: 15px;
+  align-items: flex-end;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.form-group {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.form-label {
+  color: #007bff;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  margin-bottom: 8px;
+  letter-spacing: 0.5px;
+}
+
+.form-input {
+  padding: 12px 15px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 14px;
+  font-family: inherit;
+  outline: none;
+  transition: border-color 0.3s;
+}
+
+.form-input:focus {
+  border-color: #007bff;
+}
+
+.form-select {
+  appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath fill='%23333' d='M6 9L1 4h10z'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 15px center;
+  padding-right: 40px;
+  cursor: pointer;
+}
+
+.appointment-button {
+  background: #007bff;
+  color: white;
+  border: none;
+  padding: 12px 30px;
+  font-size: 14px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  border-radius: 4px;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background 0.3s;
+}
+
+.appointment-button:hover {
+  background: #0056d2;
+}
+
+@media (max-width: 1024px) {
+  .appointment-form {
+    flex-wrap: wrap;
+  }
+
+  .form-group {
+    flex: 1 1 calc(50% - 10px);
+    min-width: 200px;
+  }
+
+  .appointment-button {
+    flex: 1 1 100%;
+    margin-top: 10px;
+  }
+}
+
+@media (max-width: 768px) {
+  .banner-image {
+    height: 80vh;
+  }
+
+  .appointment-form-container {
+    bottom: 50px;
+    width: 95%;
+  }
+
+  .appointment-form {
+    padding: 20px;
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .form-group {
+    flex: 1 1 100%;
+  }
+
+  .appointment-button {
+    margin-top: 10px;
+    width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .banner-image {
+    height: 70vh;
+  }
+
+  .appointment-form-container {
+    bottom: 30px;
+  }
+
+  .appointment-form {
+    padding: 15px;
+  }
+
+  .form-label {
+    font-size: 11px;
+  }
+
+  .form-input {
+    padding: 10px 12px;
+    font-size: 13px;
+  }
+
+  .appointment-button {
+    padding: 12px 20px;
+    font-size: 12px;
+  }
+}
