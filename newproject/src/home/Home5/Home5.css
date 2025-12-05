@@ -1,0 +1,353 @@
+.container5{
+    padding-top: 100px;
+    padding-bottom: 100px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+     background-color: rgb(34, 23, 53);
+}
+.carousel-container {
+  width: 1500px;
+  margin: auto;
+  position: relative;
+ 
+}
+
+.title-testimonial {
+    font-size: 14px;
+    color: rgb(255, 255, 255);
+    text-align: center;
+    margin-bottom: 0px;
+    font-weight: 500;
+}
+
+.testimonial-heading {
+  font-size: 48px;
+  font-weight: 100;
+  color: rgb(255, 255, 255);
+   text-align: center;
+  margin-bottom: 80px;
+  margin-top: 4px;
+}
+.carousel-viewport {
+  overflow: hidden;
+  width: 100%;
+}
+
+.carousel-cards-row {
+  display: flex;
+  transition: transform 0.5s ease;
+}
+
+.carousel-card-wrapper {
+  box-sizing: border-box;
+  padding: 10px;
+}
+
+.carousel-card {
+  background: #1596ff;
+  border-radius: 8px;
+  padding: 20px;
+  padding-top: 30px;
+  height: 250px;
+ 
+  display: flex;
+  align-self: start;
+  justify-content: space-around;
+  gap: 20px;
+  text-align: start;
+  border-bottom: 10px solid var(--secondary-color);
+}
+
+.carousel-button {
+  position: absolute;
+  top: 50%;
+  background: var(--primary-color);
+  color: #fff;
+  border: none;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  transform: translateY(-50%);
+  cursor: pointer;
+  user-select: none;
+}
+
+.carousel-button:disabled {
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+
+.carousel-button-prev {
+  left: 0;
+}
+
+.carousel-button-next {
+  right: 0;
+}
+@media (max-width: 1024px) {
+  .carousel-container {
+    width: 720px;
+  }
+}
+
+.carousel-dots {
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+  gap: 10px;
+}
+
+.carousel-dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background-color: #ccc;
+  padding: 3px;
+  border: 3px solid var(--secondary-color);
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.carousel-dot.active {
+  background-color: var(--secondary-color);
+  padding: 3px;
+  border: 3px solid #a5a5a5;
+}
+@media (max-width: 768px) {
+  .carousel-container {
+    width: 100%;
+  }
+}
+
+
+.card-image{
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+  border-radius: 100px;
+}
+
+.card-left {
+  flex-shrink: 0;
+}
+
+
+.card-right {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.card-title {
+  margin: 0;
+  font-size: 25px;
+  font-weight: 600;
+  color: #fff;
+}
+
+.card-designation {
+  margin: 0;
+  font-size: 18px;
+    color: #fff;
+
+}
+
+.card-description {
+  margin-top: 8px;
+  font-size: 16px;
+  line-height: 1.5;
+   color: #fff;
+
+}
+
+
+@media (max-width: 600px) {
+  .carousel-card {
+    flex-direction: column;
+    text-align: center;
+    width: 310px;
+  }
+
+  .card-left {
+    margin: auto;
+  }
+
+  .card-image {
+    width: 80px;
+    height: 80px;
+  }
+
+  .card-right {
+    align-items: center;
+  }
+}
+
+.title-testimonial {
+  font-size: clamp(12px, 1.5vw, 14px);
+}
+
+.testimonial-heading {
+  font-size: clamp(28px, 6vw, 48px);
+  margin-bottom: clamp(40px, 8vw, 80px);
+}
+
+.card-title {
+  font-size: clamp(18px, 4vw, 25px);
+}
+
+.card-designation {
+  font-size: clamp(14px, 2.5vw, 18px);
+}
+
+.card-description {
+  font-size: clamp(13px, 2vw, 16px);
+}
+
+
+@media (max-width: 1200px) {
+  .container5 {
+    padding-top: 80px;
+    padding-bottom: 80px;
+  }
+
+  .carousel-container {
+    width: calc(100% - 40px);
+    max-width: 1000px;
+  }
+
+  .carousel-card {
+    height: auto;
+    min-height: 220px;
+  }
+}
+
+
+@media (max-width: 992px) {
+  .carousel-container {
+    width: calc(100% - 30px);
+    max-width: 900px;
+  }
+
+  .carousel-card {
+    flex-direction: column;
+    height: auto;
+    text-align: center;
+    padding: 18px;
+    padding-top: 24px;
+  }
+
+  .card-left {
+    margin-bottom: 10px;
+  }
+
+  .card-image {
+    width: 90px;
+    height: 90px;
+  }
+
+  .card-right {
+    align-items: center;
+  }
+}
+
+
+@media (max-width: 768px) {
+  .container5 {
+    padding-top: 60px;
+    padding-bottom: 60px;
+    gap: 16px;
+  }
+
+  .carousel-container {
+    width: calc(100% - 20px);
+    margin: 10px auto;
+  }
+
+  .carousel-card {
+    padding: 16px;
+    padding-top: 20px;
+    min-height: 200px;
+  }
+
+  .carousel-button {
+    width: 36px;
+    height: 36px;
+    font-size: 14px;
+  }
+
+  .carousel-dots {
+    gap: 8px;
+    margin-top: 16px;
+  }
+
+  .carousel-dot {
+    width: 10px;
+    height: 10px;
+    padding: 2px;
+    border: 2px solid var(--secondary-color);
+  }
+
+  .card-image {
+    width: 80px;
+    height: 80px;
+  }
+
+  .card-designation {
+    margin: 0;
+  }
+}
+
+
+@media (max-width: 480px) {
+  .container5 {
+    padding-top: 50px;
+    padding-bottom: 50px;
+    gap: 12px;
+  }
+
+  .carousel-container {
+    width: calc(100% - 16px);
+    margin: 8px auto;
+  }
+
+  .testimonial-heading {
+    margin-bottom: 24px;
+  }
+
+  .carousel-card {
+    padding: 14px;
+    padding-top: 18px;
+    min-height: 180px;
+    gap: 12px;
+  }
+
+  .carousel-button {
+    width: 32px;
+    height: 32px;
+  }
+
+  .card-image {
+    width: 70px;
+    height: 70px;
+  }
+
+  .card-right {
+    gap: 8px;
+  }
+
+  .carousel-dots {
+    gap: 6px;
+  }
+
+  .carousel-dot {
+    width: 8px;
+    height: 8px;
+    padding: 1px;
+    border: 2px solid var(--secondary-color);
+  }
+}
+

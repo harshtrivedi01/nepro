@@ -1,0 +1,129 @@
+.team-section {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0px;
+  padding: 50px 20px;
+  max-width: 1500px;
+  margin: auto;
+  padding-bottom: 150px;
+  padding-top: 150px;
+}
+
+.team-left {
+  flex: 1;
+}
+
+.head{
+    color: #4280d6;
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 00px;
+}
+.team-heading {
+  font-size: 48px;
+  font-weight: 100;
+  margin: 4px;
+  margin-left: 0px;
+  margin-bottom: 15px;
+}
+
+.team-paragraph {
+  font-size: 19px;
+  line-height: 1.5;
+  margin-bottom: 20px;
+  color: #7e7c7c;
+}
+
+.team-btn {
+  padding: 20px 35px;
+  background: var(--secondary-color);
+  border: none;
+  color: black;
+  font-size: 14px;
+  font-weight: 700;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-bottom: 40px;
+}
+
+.team-btn:hover {
+  background: var(--secondary-color);
+}
+
+.team-right {
+  flex: 1.5;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+
+}
+
+.team-card {
+  background: white;
+  text-align: center;
+ padding-bottom: 20px;
+  background-color: var(--primary-color);
+    border-bottom: var(--secondary-color) 8px solid;
+}
+
+.team-image {
+  width: 290px;
+  height: 320px;
+  object-fit: fill ;
+}
+
+.team-name {
+  font-size: 18px;
+  margin: 10px 0 5px;
+    color: #ffffff;
+}
+
+.team-role {
+  color: #b6b4b4;
+  font-size: 18px;
+  margin-bottom: 20px;
+  font-weight: 800;
+}
+
+.social-row {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 40px;
+}
+
+.social-row span {
+  background: var(--secondary-color);
+  padding: 8px 8px;
+  border-radius: 100px;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.social-row span:hover {
+  background: var(--secondary-color);
+}
+
+@media (max-width: 900px) {
+  .team-section {
+    flex-direction: column;
+     align-items: center;
+    margin-bottom: 10px;
+  }
+
+  .team-right {
+    grid-template-columns: 1fr 1fr;
+    margin-bottom: 10px;
+  }
+}
+
+@media (max-width: 600px) {
+  .team-right {
+    grid-template-columns: 1fr;
+    align-items: center;
+    margin-bottom: 10px;
+    
+  }
+  
+}

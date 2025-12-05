@@ -3,3 +3,8 @@ body{
     background-color: #ffffff;
     margin: 0;
 }
+
+:root {
+  --primary-color: #0094e9;
+  --secondary-color: #ffd800;
+}

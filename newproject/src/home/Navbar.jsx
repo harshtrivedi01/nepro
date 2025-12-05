@@ -1,12 +1,21 @@
 import React, { useState } from "react";
 import "./Navbar.css";
+const navItems = [
+  { name: "Home", href: "#", isActive: true },
+  { name: "About", href: "#" },
+  { name: "Services", href: "#" },
+  { name: "Portfolio", href: "#" },
+  { name: "Pricing", href: "#" },
+  { name: "Blog", href: "#" },
+  { name: "Contact", href: "#" },
+];
 
 export default function Navbar() {
   const [menuOpen, setMenuOpen] = useState(false);
-
+  const menuClasses = `main-navbar__menu ${menuOpen ? "is-active" : ""}`;
   return (
     <header className="site-header">
-      {/* -------- TOP BLUE BAR -------- */}
+
       <div className="top-bar">
         <div className="top-bar__inner header-container">
           <p className="top-bar__text">
@@ -17,7 +26,7 @@ export default function Navbar() {
           </p>
 
           <div className="top-bar-section social-links">
-            {/* Social icons – using simple letters/icons so you don't need extra libs */}
+
             <a href="#" aria-label="Facebook" className="social-icon">
               f
             </a>
@@ -34,14 +43,14 @@ export default function Navbar() {
         </div>
       </div>
 
-      {/* -------- MAIN NAV -------- */}
+
       <div className="main-navbar header-container">
         <a href="#" className="main-navbar__brand">
           <span className="brand-main">CLEANING</span>
           <span className="brand-highlight">COMPANY</span>
         </a>
 
-        {/* MOBILE TOGGLE */}
+
         <button
           className={`main-navbar__toggle ${menuOpen ? "is-active" : ""}`}
           onClick={() => setMenuOpen(!menuOpen)}
@@ -52,49 +61,25 @@ export default function Navbar() {
           <span className="bar"></span>
         </button>
 
-        {/* MENU */}
-        <nav className={`main-navbar__menu ${menuOpen ? "is-active" : ""}`}>
+
+
+        <nav className={menuClasses} aria-label="Main navigation">
           <ul className="main-navbar__list">
-            <li className="main-navbar__item">
-              <a
-                className="main-navbar__link main-navbar__link--active"
-                href="#"
-              >
-                Home
-              </a>
-            </li>
-            <li className="main-navbar__item">
-              <a className="main-navbar__link" href="#">
-                About
-              </a>
-            </li>
-            <li className="main-navbar__item">
-              <a className="main-navbar__link" href="#">
-                Services
-              </a>
-            </li>
-            <li className="main-navbar__item">
-              <a className="main-navbar__link" href="#">
-                Portfolio
-              </a>
-            </li>
-            <li className="main-navbar__item">
-              <a className="main-navbar__link" href="#">
-                Pricing
-              </a>
-            </li>
-            <li className="main-navbar__item">
-              <a className="main-navbar__link" href="#">
-                Blog
-              </a>
-            </li>
-            <li className="main-navbar__item">
-              <a className="main-navbar__link" href="#">
-                Contact
-              </a>
-            </li>
+            {navItems.map((item) => (
+
+              <li key={item.name} className="main-navbar__item">
+                <a
+                  className={`main-navbar__link ${item.isActive ? "main-navbar__link--active" : ""}`}
+                  href={item.href}
+                  {...(item.isActive && { "aria-current": "page" })}
+                >
+                  {item.name}
+                </a>
+              </li>
+            ))}
           </ul>
         </nav>
+
       </div>
     </header>
   );
