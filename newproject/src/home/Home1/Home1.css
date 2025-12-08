@@ -1,37 +1,43 @@
-
 .banner-section {
   position: relative;
   width: 100%;
-  height: 60vh; 
+  min-height: 60vh;
+  overflow: hidden;
 }
 
 .banner-image {
   width: 100%;
-  height: 80vh;
+  height: 100%;
+  max-height: 80vh;
   object-fit: cover;
-  display: block;
-  margin-top: 34px;
+
+  margin-top: 0;
   filter: brightness(60%);
 }
 
 .banner-inner {
   position: absolute;
   top: 50%;
-  left: 50px;
+  left: clamp(16px, 8%, 170px);
   transform: translateY(-50%);
-  max-width: 500px;
+  max-width: min(600px, 80%);
   color: #fff;
+  padding: 0 8px;
 }
 
 .heading-xl {
-  font-size: 18px;
-  font-weight: 400;
+  font-size: clamp(0.85rem, 1.4vw, 1.1rem);
+  font-weight: 300;
+  color: rgb(191, 193, 194);
 }
 
 .paragraph {
-  font-size: 40px;
+  font-size: clamp(20px, 4.5vw, 45px);
   font-weight: 500;
   margin: 20px 0 30px;
+  width: 100%;
+  max-width: 120%;
+  line-height: 1.05;
 }
 
 .btn-blue,
@@ -51,33 +57,44 @@
 
 .btn-blue:hover,
 .appointment-button:hover {
-  background: var(--primary-color); 
+  background: var(--primary-color);
 }
 
 
 .appointment-form-container {
   position: absolute;
-  bottom: 78px;
+  bottom: 158px;
   left: 50%;
   transform: translateX(-50%);
-  width: 90%;
+  width: 100%;
   max-width: 1500px;
+  padding: 0 12px;
 }
 
 .appointment-form {
   background: white;
-  padding: 30px;
   display: flex;
   gap: 15px;
-  align-items: flex-end; 
+  align-items: flex-end;
+  flex-wrap: wrap;
   box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+.form-button-wrapper{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 86px;
+  background-color:var(--primary-color);
+  padding: 12px;
 }
 
 .form-group {
-  flex: 1; 
+  flex: 1;
   display: flex;
   flex-direction: column;
   width: 100%;
+  padding: 0 15px 20px;
+  min-width: 0;
 }
 
 .form-label {
@@ -92,7 +109,7 @@
 .form-input {
   padding: 12px 15px;
   border: none;
-  border-bottom: 1px solid #ccc;
+  border-bottom: 2px solid #ccc;
   background-color: #fff;
   font-size: 14px;
   font-family: inherit;
@@ -108,143 +125,66 @@
   appearance: none;
   padding-right: 40px;
   cursor: pointer;
-  padding: 12px 15px; 
-  border-bottom: 1px solid #ccc;
+  padding: 12px 15px;
+  border-bottom: 2px solid #ccc;
 }
 
 .appointment-button {
   height: 100%;
-  border-radius: 4px; 
+  border-radius: 4px;
   padding: 12px 30px;
   font-size: 14px;
   font-weight: 600;
   text-transform: uppercase;
   letter-spacing: 0.5px;
   white-space: nowrap;
+  min-width: 120px;
 }
 
-
-@media (max-width: 1200px) {
-  .banner-section {
-    height: auto;
-  }
-  .banner-image {
-    height: 60vh;
-  }
-}
-
-
-@media (max-width: 1024px) {
-  .banner-inner {
-    left: 30px;
-    max-width: 70%;
-  }
-
-  .paragraph {
-    font-size: 18px;
-  }
-
-
-  .appointment-form {
-    flex-wrap: wrap;
-  }
-  .form-group {
-    flex: 1 1 calc(50% - 10px);
-    min-width: 200px;
-  }
-  .appointment-button {
-    flex: 1 1 100%;
-    margin-top: 10px;
-    width: 100%;
-  }
-}
 
 
 @media (max-width: 768px) {
   .banner-image {
-    height: 80vh; 
-  }
+  width: 100%;
+  height: 487px;
+  max-height: 80vh;
+  object-fit: cover;
 
+  margin-top: 0;
+  filter: brightness(60%);
+}
+  .banner-section {
+    min-height: 45vh;
+  }
   .banner-inner {
-    left: 10px;
-    max-width: 100%;
+    left: 5%;
+    top: 58%;
+    padding: 0%;
+    max-width: 90%;
   }
-
+  .paragraph {
+    font-size: clamp(16px, 5.5vw, 26px);
+  }
   .appointment-form-container {
-    bottom: -70px; 
-    width: 80%;
+    position: static;
+    transform: none;
+    bottom: auto;
+    margin-top: 40px;
+    width: 95%;
   }
-
- 
   .appointment-form {
-    padding: 20px;
-    flex-direction: column;
     align-items: stretch;
+    padding-top: 10px;
+
+    
   }
   .form-group {
     flex: 1 1 100%;
+    min-width: 0;
   }
-  .appointment-button {
-    margin-top: 10px;
-    width: 100%; 
-  }
-}
-
-
-@media (max-width: 576px) {
-  .banner-section {
-    height: auto;
-  }
-  .banner-image {
-    height: 50vh;
-  }
-}
-
-
-@media (max-width: 480px) {
-  .banner-image {
-    height: 70vh;
-  }
-
-  .banner-inner {
-    left: 15px;
-    right: 15px;
-    transform: translateY(-40%);
-  }
-
-  .heading-xl {
-    font-size: 14px;
-  }
-  .paragraph {
-    font-size: 15px;
-  }
-  
-
-  .btn-blue,
-  .appointment-button {
+  .form-button-wrapper{
     width: 100%;
-    text-align: center;
-    padding: 12px;
-   
-  }
-
-  .appointment-form-container {
-    bottom: -80px;
-  }
-  .appointment-form {
-    padding: 15px;
-  }
-
-
-  .form-label {
-    font-size: 11px;
-  }
-  .form-input,
-  .form-select {
-    padding: 10px 12px;
-    font-size: 13px;
-  }
-  .appointment-button {
-    font-size: 12px;
+    min-height: 56px;
   }
 }
+

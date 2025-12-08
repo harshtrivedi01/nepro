@@ -9,8 +9,8 @@ export default function Home1() {
     <main className="main">
       <Banner
         image={img}
-        title="All Your Files in One Secure Location."
-        description="We store all your most important files in one secure location."
+        title="Leave the house cleaning chores to us."
+        description="Let us do the dirty work, so you don't have to."
         buttonText="LEARN MORE"
       />
 

@@ -9,6 +9,7 @@ import Home6 from "./home/Home6/Home6";
 import Home7 from "./home/Home7/Home7";
 import Home8 from "./home/Home8/Home8";
 import Footer from "./Footer/Footer";
+import Execrise from "./component/Exercise";
 
 function App() {
 
@@ -23,6 +24,8 @@ function App() {
      <Home6/>
      <Home7/>
      <Home8/>
+
+     {/* <Execrise/> */}
      <Footer/>
     </>
   );

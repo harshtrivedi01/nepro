@@ -69,9 +69,11 @@ export default function AppointmentForm() {
                     ]}
                 />
 
+             <div className="form-button-wrapper">
                 <button type="submit" className="appointment-button">
-                    MAKE AN APPOINTMENT
+                    Book Appointment
                 </button>
+             </div>
             </form>
         </div>
     );
